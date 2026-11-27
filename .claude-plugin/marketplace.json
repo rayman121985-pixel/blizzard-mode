@@ -1,0 +1,5 @@
+{
+  "name": "blizzard-mode",
+  "owner": { "name": "rayman121985-pixel" },
+  "plugins": [{ "name": "nelson-snow", "source": "./" }]
+}

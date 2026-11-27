@@ -1,0 +1,6 @@
+{
+  "name": "nelson-snow",
+  "version": "0.1.0",
+  "description": "A soft, rounded mid-century Christmas theme whose snow drift rises as the context window fills.",
+  "types": "./types/index.d.ts"
+}
